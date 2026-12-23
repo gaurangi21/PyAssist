@@ -1,0 +1,30 @@
+:root {
+ --ink:#24243c; --muted:#605e77; --violet:#6545c4;
+ --paper:#f6f5fb; --line:#dedbea; --font:"Avenir Next","Segoe UI",system-ui,sans-serif;
+}
+.stApp {background:var(--paper);color:var(--ink)}
+[data-testid="stAppViewContainer"] .block-container {max-width:1100px;padding-top:2rem;padding-bottom:4rem}
+[data-testid="stSidebar"] {background:#ebe8f6;border-right:1px solid var(--line)}
+[data-testid="stMarkdownContainer"] h1,[data-testid="stMarkdownContainer"] h2,
+[data-testid="stMarkdownContainer"] h3 {font-family:var(--font);letter-spacing:-.035em;color:var(--ink);font-weight:650}
+[data-testid="stMarkdownContainer"] p,[data-testid="stWidgetLabel"] p {font-family:var(--font)}
+.brand {display:flex;align-items:center;gap:10px;font:650 25px/1.2 var(--font);letter-spacing:-.05em;color:var(--ink)}
+.brand-mark {background:#6044b4;color:white;border-radius:10px;padding:7px 10px;font:700 17px/1 monospace;letter-spacing:0}
+.brand-caption,.kicker {font:700 10px/1.5 var(--font);letter-spacing:.17em}
+.brand-caption {color:var(--muted);margin:10px 0 20px}
+.banner {position:relative;overflow:hidden;background:linear-gradient(115deg,#25203c,#49316d 72%,#60428b);
+ padding:32px 35px;border-radius:18px;border:1px solid #554076;box-shadow:0 9px 22px #31244e19}
+.banner-copy {position:relative;z-index:1;max-width:76%}
+.kicker {color:#d6b9ff}
+.banner h1 {font:650 clamp(32px,4.2vw,54px)/1.08 var(--font)!important;color:#fff!important;
+ letter-spacing:-.055em!important;margin:10px 0}
+.banner p {color:#e4ddf7;font:400 15px/1.5 var(--font);margin:0}
+.banner-art {position:absolute;right:4%;top:50%;transform:translateY(-50%);display:flex;
+ align-items:center;gap:3px;font:400 clamp(38px,6vw,86px)/1 monospace;color:#b997ef;opacity:.48}
+.stats {display:flex;flex-wrap:wrap;gap:0;padding:14px 2px 20px;color:var(--muted);font:550 12px/1.5 var(--font)}
+.stats span+span:before {content:"•";color:#8565c3;margin:0 12px}
+[data-testid="stVerticalBlockBorderWrapper"],[data-testid="stMetric"] {background:#fff;border-color:var(--line);border-radius:12px}
+.stButton button[kind="primary"] {background:var(--violet);border-color:var(--violet);color:white}
+.stButton button[kind="primary"] p {color:white}
+[data-testid="stChatMessage"] {border:1px solid var(--line);border-radius:12px;background:#fff}
+@media(max-width:650px) {.banner{padding:24px 19px}.banner-copy{max-width:100%}.banner-art{opacity:.12}}

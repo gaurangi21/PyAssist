@@ -1,0 +1,167 @@
+[
+  {
+    "question": "Which type is mutable?",
+    "options": [
+      "tuple",
+      "list",
+      "str",
+      "int"
+    ],
+    "answer": 1,
+    "explanation": "Lists can be changed after creation."
+  },
+  {
+    "question": "What does len([4, 8, 12]) return?",
+    "options": [
+      "2",
+      "3",
+      "12",
+      "24"
+    ],
+    "answer": 1,
+    "explanation": "len() counts the three elements."
+  },
+  {
+    "question": "Which keyword defines a function?",
+    "options": [
+      "func",
+      "define",
+      "def",
+      "function"
+    ],
+    "answer": 2,
+    "explanation": "Use def followed by the function name."
+  },
+  {
+    "question": "What does range(3) produce?",
+    "options": [
+      "1, 2, 3",
+      "0, 1, 2",
+      "0, 1, 2, 3",
+      "3 only"
+    ],
+    "answer": 1,
+    "explanation": "The stop value is excluded."
+  },
+  {
+    "question": "Which method adds one item to a list?",
+    "options": [
+      "push",
+      "append",
+      "add",
+      "extend"
+    ],
+    "answer": 1,
+    "explanation": "append() adds a single item."
+  },
+  {
+    "question": "What is 7 // 2?",
+    "options": [
+      "3.5",
+      "4",
+      "3",
+      "1"
+    ],
+    "answer": 2,
+    "explanation": "Floor division rounds the quotient down."
+  },
+  {
+    "question": "Which value represents absence?",
+    "options": [
+      "null",
+      "empty",
+      "None",
+      "void"
+    ],
+    "answer": 2,
+    "explanation": "None is Python's absence-of-value singleton."
+  },
+  {
+    "question": "What does a set do with duplicates?",
+    "options": [
+      "Keeps all",
+      "Removes duplicates",
+      "Sorts them",
+      "Raises an error"
+    ],
+    "answer": 1,
+    "explanation": "Set elements are unique."
+  },
+  {
+    "question": "Which clause handles an exception?",
+    "options": [
+      "catch",
+      "except",
+      "error",
+      "handle"
+    ],
+    "answer": 1,
+    "explanation": "An except clause handles matching exceptions."
+  },
+  {
+    "question": "What is the result of 'abc'[1]?",
+    "options": [
+      "a",
+      "b",
+      "c",
+      "ab"
+    ],
+    "answer": 1,
+    "explanation": "Indexing begins at zero."
+  },
+  {
+    "question": "Which keyword exits a loop?",
+    "options": [
+      "stop",
+      "exit",
+      "break",
+      "return"
+    ],
+    "answer": 2,
+    "explanation": "break exits the nearest loop."
+  },
+  {
+    "question": "What does a dictionary store?",
+    "options": [
+      "Only numbers",
+      "Key-value pairs",
+      "Only strings",
+      "Ordered indexes only"
+    ],
+    "answer": 1,
+    "explanation": "A dictionary maps keys to values."
+  },
+  {
+    "question": "Which keyword produces a generator value?",
+    "options": [
+      "return",
+      "yield",
+      "send",
+      "produce"
+    ],
+    "answer": 1,
+    "explanation": "yield suspends the generator and produces a value."
+  },
+  {
+    "question": "What does sorted() return?",
+    "options": [
+      "A new list",
+      "None",
+      "A set",
+      "A string"
+    ],
+    "answer": 0,
+    "explanation": "sorted() returns a new list."
+  },
+  {
+    "question": "What does an f-string allow?",
+    "options": [
+      "Only numbers",
+      "Expressions in braces",
+      "Only fixed text",
+      "Automatic sorting"
+    ],
+    "answer": 1,
+    "explanation": "Expressions in braces are evaluated when the f-string is built."
+  }
+]

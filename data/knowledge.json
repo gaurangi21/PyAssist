@@ -1,0 +1,518 @@
+[
+  {
+    "id": "variables",
+    "title": "Variables",
+    "aliases": [
+      "variable",
+      "variable assignment"
+    ],
+    "answer": "A variable is a name that refers to an object. Assignment binds a name to a value. Python determines the object's type at runtime.",
+    "example": "name = 'Asha'\nage = 21"
+  },
+  {
+    "id": "types",
+    "title": "Data types",
+    "aliases": [
+      "data types",
+      "int float str bool",
+      "type conversion",
+      "casting"
+    ],
+    "answer": "Common built-in types include int, float, str, bool, list and dict. Use int(), float() or str() to convert compatible values.",
+    "example": "age = int('21')\nprice = float('12.5')"
+  },
+  {
+    "id": "lists",
+    "title": "Lists",
+    "aliases": [
+      "list",
+      "list methods",
+      "append",
+      "extend",
+      "pop"
+    ],
+    "answer": "A list is an ordered, mutable collection. append() adds one item, extend() adds items from an iterable, and pop() removes and returns an item.",
+    "example": "scores = [72, 81]\nscores.append(90)"
+  },
+  {
+    "id": "tuples",
+    "title": "Tuples",
+    "aliases": [
+      "tuple",
+      "immutable sequence"
+    ],
+    "answer": "A tuple is an ordered collection whose elements cannot be reassigned. Tuples are useful for fixed groups of values.",
+    "example": "point = (3, 5)\nx, y = point"
+  },
+  {
+    "id": "sets",
+    "title": "Sets",
+    "aliases": [
+      "set",
+      "set operations",
+      "union",
+      "intersection"
+    ],
+    "answer": "A set stores unique hashable elements. Use | for union and & for intersection. Sets do not support positional indexing.",
+    "example": "a = {1, 2, 3}\nb = {2, 4}\nprint(a & b)"
+  },
+  {
+    "id": "dicts",
+    "title": "Dictionaries",
+    "aliases": [
+      "dict",
+      "dictionary",
+      "dictionary methods",
+      "key value"
+    ],
+    "answer": "A dictionary maps hashable keys to values. Use d[key] to access a value or d.get(key, default) to provide a fallback.",
+    "example": "student = {'name': 'Riya', 'score': 88}\nprint(student.get('score'))"
+  },
+  {
+    "id": "loops",
+    "title": "For loops",
+    "aliases": [
+      "for loop",
+      "for loops",
+      "iterate",
+      "iteration"
+    ],
+    "answer": "A for loop visits each item in an iterable. range() supplies a sequence of integers when you need to repeat a fixed number of times.",
+    "example": "for name in ['Asha', 'Riya']:\n    print(name)"
+  },
+  {
+    "id": "while",
+    "title": "While loops",
+    "aliases": [
+      "while loop",
+      "while loops"
+    ],
+    "answer": "A while loop repeats as long as its condition is true. Update the condition or use break when the loop should stop.",
+    "example": "count = 0\nwhile count < 3:\n    count += 1"
+  },
+  {
+    "id": "conditions",
+    "title": "Conditional statements",
+    "aliases": [
+      "if else",
+      "if statement",
+      "elif",
+      "conditions"
+    ],
+    "answer": "Use if, elif and else to choose between branches. Python checks conditions in order and executes the first matching branch.",
+    "example": "score = 78\nif score >= 60:\n    print('Pass')\nelse:\n    print('Try again')"
+  },
+  {
+    "id": "functions",
+    "title": "Functions",
+    "aliases": [
+      "function",
+      "functions",
+      "def",
+      "define function",
+      "parameters"
+    ],
+    "answer": "A function groups reusable statements. Define it with def, pass inputs as parameters and use return to send a value back to the caller.",
+    "example": "def greet(name):\n    return 'Hello, ' + name\nprint(greet('Asha'))"
+  },
+  {
+    "id": "arguments",
+    "title": "Arguments",
+    "aliases": [
+      "arguments",
+      "keyword arguments",
+      "default arguments",
+      "args kwargs"
+    ],
+    "answer": "Arguments are values passed to a function. Parameters are names in its definition. A default value is used when the caller omits that argument.",
+    "example": "def greet(name='friend'):\n    return f'Hello, {name}'"
+  },
+  {
+    "id": "comprehensions",
+    "title": "List comprehensions",
+    "aliases": [
+      "list comprehension",
+      "list comprehensions",
+      "comprehension"
+    ],
+    "answer": "A list comprehension creates a new list from an iterable, optionally filtering items with an if clause.",
+    "example": "squares = [n * n for n in range(5)]\nevens = [n for n in range(8) if n % 2 == 0]"
+  },
+  {
+    "id": "strings",
+    "title": "Strings",
+    "aliases": [
+      "string",
+      "strings",
+      "str methods",
+      "slicing",
+      "slice"
+    ],
+    "answer": "Strings are immutable sequences of Unicode characters. Indexing starts at zero, and slicing uses start:stop:step with an exclusive stop.",
+    "example": "word = 'Python'\nprint(word[0])\nprint(word[1:4])"
+  },
+  {
+    "id": "fstrings",
+    "title": "F-strings",
+    "aliases": [
+      "f string",
+      "f strings",
+      "format string",
+      "string formatting"
+    ],
+    "answer": "An f-string inserts expressions inside braces in a string prefixed with f. Format specifications can control how values are displayed.",
+    "example": "name = 'Riya'\nscore = 87.5\nprint(f'{name}: {score:.1f}')"
+  },
+  {
+    "id": "range",
+    "title": "Range",
+    "aliases": [
+      "range function",
+      "range",
+      "range loop"
+    ],
+    "answer": "range(start, stop, step) represents a sequence of integers. The stop value is excluded. With one argument, the sequence starts at zero.",
+    "example": "print(list(range(2, 8, 2)))"
+  },
+  {
+    "id": "exceptions",
+    "title": "Exception handling",
+    "aliases": [
+      "try except",
+      "exception",
+      "exceptions",
+      "error handling",
+      "try finally"
+    ],
+    "answer": "Use try for code that may raise an exception and except to handle a specified exception. finally runs when leaving the try statement, whether an exception occurred or not.",
+    "example": "try:\n    n = int('42')\nexcept ValueError:\n    n = 0"
+  },
+  {
+    "id": "syntax",
+    "title": "Syntax errors",
+    "aliases": [
+      "syntax error",
+      "syntax errors",
+      "indentation error",
+      "indentation"
+    ],
+    "answer": "A syntax error means Python cannot parse the code. Check punctuation, matching brackets and indentation near the reported line.",
+    "example": "if 3 > 2:\n    print('Correct indentation')"
+  },
+  {
+    "id": "nameerror",
+    "title": "NameError",
+    "aliases": [
+      "nameerror",
+      "undefined variable",
+      "name error"
+    ],
+    "answer": "NameError occurs when a name is not found in the current scope. Check spelling and make sure the name is assigned before it is used.",
+    "example": "score = 90\nprint(score)"
+  },
+  {
+    "id": "typeerror",
+    "title": "TypeError",
+    "aliases": [
+      "typeerror",
+      "type error"
+    ],
+    "answer": "TypeError occurs when an operation receives an unsuitable type. Inspect the types of the values involved and convert them when appropriate.",
+    "example": "age = '21'\nprint(int(age) + 1)"
+  },
+  {
+    "id": "valueerror",
+    "title": "ValueError",
+    "aliases": [
+      "valueerror",
+      "value error"
+    ],
+    "answer": "ValueError occurs when an argument has an acceptable type but an unsuitable value, such as int('hello'). Validate or handle the value before conversion.",
+    "example": "try:\n    number = int('hello')\nexcept ValueError:\n    number = 0"
+  },
+  {
+    "id": "indexerror",
+    "title": "IndexError",
+    "aliases": [
+      "indexerror",
+      "index error",
+      "list index out of range"
+    ],
+    "answer": "IndexError occurs when a sequence index is outside its valid range. For a list of length n, ordinary nonnegative indexes run from 0 to n-1.",
+    "example": "items = ['a', 'b']\nprint(items[0])"
+  },
+  {
+    "id": "classes",
+    "title": "Classes and objects",
+    "aliases": [
+      "class",
+      "classes",
+      "object oriented",
+      "oop",
+      "object"
+    ],
+    "answer": "A class defines a type with attributes and methods. An object is an instance of that class. __init__ initializes a newly created instance.",
+    "example": "class Player:\n    def __init__(self, name):\n        self.name = name\np = Player('Asha')"
+  },
+  {
+    "id": "inheritance",
+    "title": "Inheritance",
+    "aliases": [
+      "inheritance",
+      "super",
+      "parent class"
+    ],
+    "answer": "A subclass can reuse or extend behavior from a parent class. super() provides access to methods in the parent class.",
+    "example": "class Animal:\n    def speak(self):\n        return 'sound'\nclass Dog(Animal):\n    def speak(self):\n        return 'woof'"
+  },
+  {
+    "id": "modules",
+    "title": "Modules and imports",
+    "aliases": [
+      "module",
+      "modules",
+      "import",
+      "imports",
+      "package"
+    ],
+    "answer": "A module is a Python file containing definitions and statements. import loads a module so its names can be used. Packages organize related modules.",
+    "example": "import math\nprint(math.sqrt(25))"
+  },
+  {
+    "id": "files",
+    "title": "File handling",
+    "aliases": [
+      "file handling",
+      "read file",
+      "write file",
+      "open file"
+    ],
+    "answer": "Use open() to work with a file. A with statement closes the file when the block ends. Text mode 'r' reads and 'w' writes, replacing existing contents.",
+    "example": "with open('notes.txt', 'r', encoding='utf-8') as file:\n    notes = file.read()"
+  },
+  {
+    "id": "lambda",
+    "title": "Lambda functions",
+    "aliases": [
+      "lambda",
+      "lambda function",
+      "anonymous function"
+    ],
+    "answer": "A lambda creates a small anonymous function with a single expression. Its result is returned automatically.",
+    "example": "double = lambda x: x * 2\nprint(double(4))"
+  },
+  {
+    "id": "mapfilter",
+    "title": "Map and filter",
+    "aliases": [
+      "map",
+      "filter",
+      "map function",
+      "filter function"
+    ],
+    "answer": "map() applies a function to each item in an iterable. filter() keeps items for which a predicate is true. Both return iterators in Python 3.",
+    "example": "nums = [1, 2, 3]\nprint(list(map(lambda n: n * 2, nums)))"
+  },
+  {
+    "id": "enumerate",
+    "title": "Enumerate",
+    "aliases": [
+      "enumerate",
+      "enumerate function"
+    ],
+    "answer": "enumerate() yields pairs containing a count and an item from an iterable. Its optional start argument changes the first count.",
+    "example": "for i, name in enumerate(['Asha', 'Riya'], start=1):\n    print(i, name)"
+  },
+  {
+    "id": "zip",
+    "title": "Zip",
+    "aliases": [
+      "zip function",
+      "zip"
+    ],
+    "answer": "zip() combines corresponding items from multiple iterables. By default it stops when the shortest iterable is exhausted.",
+    "example": "names = ['Asha', 'Riya']\nscores = [80, 90]\nprint(list(zip(names, scores)))"
+  },
+  {
+    "id": "scope",
+    "title": "Variable scope",
+    "aliases": [
+      "scope",
+      "global variable",
+      "local variable",
+      "global",
+      "nonlocal"
+    ],
+    "answer": "Scope determines where a name can be accessed. Names assigned inside a function are usually local. global refers to a module-level name and nonlocal to a name in an enclosing function.",
+    "example": "count = 0\ndef increment():\n    global count\n    count += 1"
+  },
+  {
+    "id": "recursion",
+    "title": "Recursion",
+    "aliases": [
+      "recursion",
+      "recursive function"
+    ],
+    "answer": "A recursive function calls itself on a smaller problem. A base case stops the recursion when the problem is simple enough.",
+    "example": "def factorial(n):\n    if n <= 1:\n        return 1\n    return n * factorial(n - 1)"
+  },
+  {
+    "id": "sort",
+    "title": "Sorting",
+    "aliases": [
+      "sort",
+      "sorted",
+      "sorting",
+      "sort list"
+    ],
+    "answer": "list.sort() changes a list in place and returns None. sorted() returns a new sorted list from an iterable. Use reverse=True for descending order.",
+    "example": "scores = [82, 70, 91]\nordered = sorted(scores, reverse=True)"
+  },
+  {
+    "id": "truth",
+    "title": "Boolean values",
+    "aliases": [
+      "boolean",
+      "bool",
+      "truthy",
+      "falsey",
+      "and or not"
+    ],
+    "answer": "Python uses True and False for Boolean values. Conditions can also test other objects. Empty collections, zero and None are generally false in Boolean contexts.",
+    "example": "ready = True\nif ready and 5 > 2:\n    print('Go')"
+  },
+  {
+    "id": "operators",
+    "title": "Operators",
+    "aliases": [
+      "operator",
+      "operators",
+      "arithmetic",
+      "modulo"
+    ],
+    "answer": "Python supports arithmetic operators such as +, -, *, /, // and %. The / operator performs true division, // floors the quotient and % computes the remainder.",
+    "example": "print(7 / 2)\nprint(7 // 2)\nprint(7 % 2)"
+  },
+  {
+    "id": "generators",
+    "title": "Generators",
+    "aliases": [
+      "generator",
+      "generators",
+      "yield"
+    ],
+    "answer": "A generator function uses yield to produce values one at a time. It preserves its state between iterations and can avoid building a whole list in memory.",
+    "example": "def count(n):\n    for i in range(n):\n        yield i"
+  },
+  {
+    "id": "break",
+    "title": "Break and continue",
+    "aliases": [
+      "break",
+      "continue",
+      "pass statement"
+    ],
+    "answer": "break exits the nearest loop. continue skips to its next iteration. pass is an empty statement used where a statement is syntactically required.",
+    "example": "for n in range(5):\n    if n == 2:\n        continue\n    print(n)"
+  },
+  {
+    "id": "none",
+    "title": "None",
+    "aliases": [
+      "none",
+      "none type"
+    ],
+    "answer": "None is a singleton representing the absence of a value. Test for it with is None. Functions without an explicit return value return None.",
+    "example": "result = None\nif result is None:\n    print('No result yet')"
+  },
+  {
+    "id": "identity",
+    "title": "Equality and identity",
+    "aliases": [
+      "is versus equals",
+      "is vs equals",
+      "equality",
+      "identity",
+      "=="
+    ],
+    "answer": "The == operator compares values for equality. The is operator checks whether two references point to the same object. Use is when checking for None.",
+    "example": "a = [1, 2]\nb = [1, 2]\nprint(a == b)\nprint(a is b)"
+  },
+  {
+    "id": "testing",
+    "title": "Unit testing",
+    "aliases": [
+      "unit test",
+      "unit testing",
+      "unittest",
+      "assert"
+    ],
+    "answer": "Unit tests check small pieces of behavior. The unittest module provides TestCase and assertion methods. A simple assert checks that a condition is true.",
+    "example": "def add(a, b):\n    return a + b\nassert add(2, 3) == 5"
+  },
+  {
+    "id": "methods",
+    "title": "Methods",
+    "aliases": [
+      "method",
+      "methods",
+      "self"
+    ],
+    "answer": "A method is a function defined on a class. Instance methods receive the instance as their first parameter, conventionally named self.",
+    "example": "class Counter:\n    def __init__(self):\n        self.n = 0\n    def increment(self):\n        self.n += 1"
+  },
+  {
+    "id": "history",
+    "title": "Python history and creator",
+    "aliases": [
+      "who introduced python",
+      "who created python",
+      "who invented python",
+      "who developed python",
+      "python creator",
+      "guido van rossum",
+      "python history",
+      "who made python"
+    ],
+    "answer": "Guido van Rossum created Python. He began working on it in the late 1980s at CWI in the Netherlands. The first public release appeared in 1991.",
+    "example": "print('Hello, Python!')"
+  },
+  {
+    "id": "name",
+    "title": "Why Python is named Python",
+    "aliases": [
+      "why python named",
+      "python name origin",
+      "why is python called python",
+      "monty python"
+    ],
+    "answer": "Python was named after the British comedy group Monty Python. Guido van Rossum wanted a short, distinctive name for the language.",
+    "example": "# Python was named after Monty Python.\nprint('Hello!')"
+  },
+  {
+    "id": "basics",
+    "title": "Getting started with Python",
+    "aliases": [
+      "what is python",
+      "python language",
+      "python basics",
+      "learn python",
+      "start python"
+    ],
+    "answer": "Python is a general-purpose programming language. It is used for automation, web development, data analysis and many other tasks. Start with variables, conditions, loops and functions.",
+    "example": "name = 'Asha'\nprint(f'Hello, {name}!')"
+  },
+  {
+    "id": "versions",
+    "title": "Python versions",
+    "aliases": [
+      "python version",
+      "python 2 vs 3",
+      "python 3",
+      "python 2",
+      "python versions"
+    ],
+    "answer": "Python 3 is the maintained major version. Python 2 reached end of life in 2020. Check python.org for the latest release and supported versions.",
+    "example": "import sys\nprint(sys.version)"
+  }
+]
