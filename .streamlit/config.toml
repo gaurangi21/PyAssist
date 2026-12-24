@@ -1,8 +1,8 @@
 [theme]
-base = "light"
-primaryColor = "#bc5437"
-backgroundColor = "#f1efe8"
-secondaryBackgroundColor = "#e3e8dc"
-textColor = "#1e2a24"
+base = "dark"
+primaryColor = "#ccf36c"
+backgroundColor = "#0b100e"
+secondaryBackgroundColor = "#141b18"
+textColor = "#edf1e8"
 [server]
 headless = true
