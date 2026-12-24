@@ -59,13 +59,17 @@ context_enabled = st.sidebar.checkbox("Use conversation context", value=True,
 st.markdown("""
 <div class="banner">
  <div class="banner-copy"><div class="kicker">FIELD NOTE 001 · PYTHON STUDY</div>
- <h1>Make sense of Python.</h1>
- <p>Ask a question. Read the code. Try it for yourself.</p></div>
- <div class="banner-stamp"><span class="stamp-code">&lt;py&gt;</span><span>LEARN BY<br>DOING</span></div>
+ <h1>Build your Python instinct.</h1>
+ <p>Ask the why. Read the code. Try what you learned.</p></div>
+ <div class="terminal-card" aria-hidden="true">
+  <div class="terminal-top"><i></i><i></i><i></i></div>
+  <div class="terminal-main"><span>&gt;&gt;&gt;</span> learn()</div>
+  <div class="terminal-output">concept: <b>understood</b><br>next step: keep exploring</div>
+ </div>
 </div>
 <div class="stats"><div><b>44</b><span>CURATED LESSONS</span></div>
-<div><b>15</b><span>QUIZ PROMPTS</span></div>
-<div><b>4</b><span>WAYS TO PRACTISE</span></div></div>
+<div><b>15</b><span>QUIZ QUESTIONS</span></div>
+<div><b>04</b><span>WAYS TO PRACTISE</span></div></div>
 """, unsafe_allow_html=True)
 
 
