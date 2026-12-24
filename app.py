@@ -33,7 +33,7 @@ if "quiz_order" not in state:
 
 st.sidebar.markdown("""
 <div class="brand"><span class="brand-mark">&gt;_</span><span>PyAssist</span></div>
-<div class="brand-caption">PYTHON LEARNING DESK</div>
+<div class="brand-caption">PYTHON FIELD NOTES · STUDY 01</div>
 """, unsafe_allow_html=True)
 page = st.sidebar.radio("Workspace", ["Ask PyAssist", "Explain code", "Debug code", "Python quiz", "Chat history"])
 st.sidebar.divider()
@@ -58,12 +58,14 @@ context_enabled = st.sidebar.checkbox("Use conversation context", value=True,
 
 st.markdown("""
 <div class="banner">
- <div class="banner-art" aria-hidden="true"><span>{</span><span>_</span><span>}</span></div>
- <div class="banner-copy"><div class="kicker">PYASSIST / LEARNING WORKSPACE</div>
- <h1>Python learning desk</h1>
- <p>Ask a question, understand a code snippet, or practice a concept.</p></div>
+ <div class="banner-copy"><div class="kicker">FIELD NOTE 001 · PYTHON STUDY</div>
+ <h1>Make sense of Python.</h1>
+ <p>Ask a question. Read the code. Try it for yourself.</p></div>
+ <div class="banner-stamp"><span class="stamp-code">&lt;py&gt;</span><span>LEARN BY<br>DOING</span></div>
 </div>
-<div class="stats"><span>44 curated lessons</span><span>15 quiz questions</span><span>Static code analysis</span></div>
+<div class="stats"><div><b>44</b><span>CURATED LESSONS</span></div>
+<div><b>15</b><span>QUIZ PROMPTS</span></div>
+<div><b>4</b><span>WAYS TO PRACTISE</span></div></div>
 """, unsafe_allow_html=True)
 
 
